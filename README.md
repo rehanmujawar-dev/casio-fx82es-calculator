@@ -54,10 +54,10 @@ A browser-based replica of the **Casio fx-82ES** scientific calculator, built wi
 
 ```
 casio-fx82es-calculator/
-├── index.html
-├── style.css
-├── engine.js          # calculation engine (parser and formatting)
-├── script.js          # keypad, display and UI logic
+├── UI.html
+├── Style.css
+├── Engine.js          # calculation engine (parser and formatting)
+├── Script.js          # keypad, display and UI logic
 ├── tests/
 │   └── engine.test.js
 ├── README.md
