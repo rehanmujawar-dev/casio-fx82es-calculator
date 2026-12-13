@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Casio fx-82ES scientific calculator replica built with HTML5, CSS3 and JavaScript.">
+  <title>Casio fx-82ES Scientific Calculator</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="calc" id="calc" aria-label="fx-82ES scientific calculator">
+      <div class="head">
+        <span class="brand">CASIO</span>
+        <span class="model">fx-82ES</span>
+      </div>
+      <div class="sub">
+        <span>NATURAL-V.P.A.M.</span>
+        <span>TWO WAY POWER</span>
+      </div>
+
+      <div class="solar" aria-hidden="true"></div>
+
+      <div class="lcd" id="lcd" aria-live="polite">
+        <div class="ind" id="ind">
+          <span data-ind="S">S</span>
+          <span data-ind="A">A</span>
+          <span data-ind="hyp">hyp</span>
+          <span data-ind="M">M</span>
+          <span data-ind="STO">STO</span>
+          <span data-ind="RCL">RCL</span>
+          <span data-ind="D">D</span>
+          <span data-ind="R">R</span>
+          <span data-ind="G">G</span>
+          <span data-ind="ENG">ENG</span>
+          <span data-ind="up">&#9650;</span>
+          <span data-ind="down">&#9660;</span>
+        </div>
+        <div class="line1" id="line1"></div>
+        <div class="line2" id="line2">0</div>
+      </div>
+
+      <div class="keys" id="keys"></div>
+    </section>
+
+    <details class="help">
+      <summary>How to use / keyboard shortcuts</summary>
+      <ul>
+        <li><b class="ys">SHIFT</b> + key = yellow function (e.g. SHIFT + sin = sin&#8315;&sup1;).</li>
+        <li><b class="ra">ALPHA</b> + key = red letter (A, B, C, D, E, F, X, Y, M).</li>
+        <li><b>STO</b>: SHIFT + RCL, then press a variable key. <b>RCL</b>: RCL, then a variable key.</li>
+        <li><b>CALC</b>: if the expression has variables, it asks for their values.</li>
+        <li><b>S&#8660;D</b> switches between fraction and decimal result.</li>
+        <li><b>MODE</b> = angle unit (Deg / Rad / Gra). <b>SHIFT + MODE</b> = SETUP.</li>
+        <li>Keyboard: <code>0-9 . + - * /</code>, <code>Enter</code> (=), <code>Backspace</code> (DEL), <code>Esc</code> (AC), arrows,
+          <code>( ) ^ ! %</code>, <code>s c t</code> (sin cos tan), <code>l</code> log, <code>n</code> ln,
+          <code>r</code> root, <code>p</code> &pi;, <code>e</code> e, <code>a</code> Ans, <code>x</code> x&sup2;,
+          <code>h</code> hyp, <code>q</code> SHIFT, <code>w</code> ALPHA.</li>
+      </ul>
+      <p class="note">Unofficial educational project. Not affiliated with Casio.</p>
+    </details>
+  </main>
+
+  <script src="Engine.js"></script>
+  <script src="Script.js"></script>
+</body>
+</html>
