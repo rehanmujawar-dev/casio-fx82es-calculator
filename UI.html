@@ -2,13 +2,18 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14181e">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="description" content="Casio fx-82ES scientific calculator replica built with HTML5, CSS3 and JavaScript.">
   <title>Casio fx-82ES Scientific Calculator</title>
   <link rel="stylesheet" href="Style.css">
 </head>
 <body>
   <main class="stage">
+    <div class="fit" id="fit">
     <section class="calc" id="calc" aria-label="fx-82ES scientific calculator">
       <div class="head">
         <span class="brand">CASIO</span>
@@ -42,6 +47,7 @@
 
       <div class="keys" id="keys"></div>
     </section>
+    </div>
 
     <details class="help">
       <summary>How to use / keyboard shortcuts</summary>
@@ -63,5 +69,6 @@
 
   <script src="Engine.js"></script>
   <script src="Script.js"></script>
+  <script src="Fit.js"></script>
 </body>
 </html>

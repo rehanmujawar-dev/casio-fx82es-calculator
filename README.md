@@ -1,6 +1,3 @@
-# casio-fx82es-calculator
-Casio fx-82ES scientific calculator replica built with HTML5, CSS3 and vanilla JavaScript, with SHIFT/ALPHA keys, fractions, trigonometry, memory variables and keyboard support.
-
 # Casio fx-82ES Scientific Calculator (Web)
 
 A browser-based replica of the **Casio fx-82ES** scientific calculator, built with **HTML5, CSS3 and vanilla JavaScript**. No frameworks, no dependencies.
@@ -54,10 +51,11 @@ A browser-based replica of the **Casio fx-82ES** scientific calculator, built wi
 
 ```
 casio-fx82es-calculator/
-├── UI.html
-├── Style.css
-├── Engine.js          # calculation engine (parser and formatting)
-├── Script.js          # keypad, display and UI logic
+├── index.html
+├── style.css
+├── engine.js          # calculation engine (parser and formatting)
+├── script.js          # keypad, display and UI logic
+├── fit.js             # auto-scales the calculator for mobile and desktop
 ├── tests/
 │   └── engine.test.js
 ├── README.md
